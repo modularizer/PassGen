@@ -1,0 +1,5 @@
+{
+  "name": "PassGen",
+  "description": "A hclient-side random password generator.",
+  "requestFramePermissions": []
+}
